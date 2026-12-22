@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fallmarker",
+  "version": "1.0.0",
+  "name": "Fall Marker",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "fallmarker.Hud"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "1.21.4",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
